@@ -12,7 +12,7 @@ LINK.cpp = ${COMPILE.c} -lstdc++
 
 CPPLIB = -lstdc++
 
-#DEBUGC = -g -traceback -ftrapuv -debug all
+#DEBUGC = -g -traceback -ftrapuv -debug all -DFPE_TRAP
 
 .SUFFIXES: .c .cpp
 

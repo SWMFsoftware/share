@@ -14,7 +14,7 @@ LINK.cpp = ${COMPILE.c} -lstdc++ -lstdc++fs
 
 CPPLIB = -lstdc++ -lstdc++fs -lmpi_cxx -lmpi++
 
-#DEBUGC =  -g -Wall -Wextra -Wno-unused-parameter 
+#DEBUGC =  -g -Wall -Wextra -Wno-unused-parameter -DFPE_TRAP
 
 .SUFFIXES: .c .cpp
 
