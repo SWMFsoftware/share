@@ -9,7 +9,7 @@ LINK.cpp = ${COMPILE.c} -lstdc++
 
 CPPLIB = -lstdc++ -lmpi_cxx
 
-#DEBUGC = -g
+#DEBUGC = -g -DFPE_TRAP
 
 .SUFFIXES: .c .cpp
 

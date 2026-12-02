@@ -12,7 +12,7 @@ LINK.cpp = CC
 
 CPPLIB = 
 
-#DEBUGC = -g
+#DEBUGC = -g -DFPE_TRAP
 
 .SUFFIXES: .c .cpp
 

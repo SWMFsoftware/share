@@ -16,7 +16,7 @@ LINK.cpp = ${COMPILE.mpicxx} ${FLAGCUDA}
 
 CPPLIB = -lstdc++ -lcuda -lcurand -lcusparse
 
-#DEBUGC = -g
+#DEBUGC = -g -DFPE_TRAP
 
 .SUFFIXES: .c .cpp
 
