@@ -88,7 +88,7 @@ module CON_planet
 
   ! Frequency of updating the magnetic field information
   logical :: DoUpdateB0      = .true.
-  real    :: DtUpdateB0      = 0.0001
+  real    :: DtUpdateB0      = 5.0
   !$acc declare create(DoUpdateB0, DtUpdateB0)
 
   ! A primary axis is set to the true value
