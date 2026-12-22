@@ -28,7 +28,10 @@ FLAGCUDA = --relocatable-device-code=true \
 	-Wno-deprecated-gpu-targets --forward-unknown-to-host-compiler
 
 FLAGCC = ${FLAGC} -std=c++17 -x cu ${FLAGCUDA} \
-	--expt-extended-lambda --expt-relaxed-constexpr
+	--expt-extended-lambda --expt-relaxed-constexpr \
+	-Wno-psabi --Werror cross-execution-space-call \
+	--Werror ext-lambda-captures-this --display-error-number \
+	--diag-error 20092 -Xcudafe --diag_suppress=esa_on_defaulted_function_ignored
 
 .c.o:
 	${COMPILE.c} ${FLAGC} $< -o $@
